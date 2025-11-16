@@ -1,17 +1,17 @@
 # Documentación
 
 ## General
-- [[Home]]
+- [Inicio](Home)
 
 ## Diccionario de Datos
-- [[Diccionario de Datos ‐ Hospital Service Desk#area|Área]]
-- [[Diccionario de Datos ‐ Hospital Service Desk#ticket|Ticket]]
-- [[Diccionario de Datos ‐ Hospital Service Desk#usuario|Usuario]]
-- [[Diccionario de Datos ‐ Hospital Service Desk#workflow|Workflow]]
-- [[Diccionario de Datos ‐ Hospital Service Desk#comentario|Comentario]]
-- [[Diccionario de Datos ‐ Hospital Service Desk#adjunto|Adjuntos]]
-- [[Diccionario de Datos ‐ Hospital Service Desk#auditoria|Auditoría]]
-- [[Diccionario de Datos ‐ Hospital Service Desk#sla|SLA]]
+- [Área](Diccionario-de-Datos-‐-Hospital-Service-Desk#area)
+- [Ticket](Diccionario-de-Datos-‐-Hospital-Service-Desk#ticket)
+- [Usuario](Diccionario-de-Datos-‐-Hospital-Service-Desk#usuario)
+- [Workflow](Diccionario-de-Datos-‐-Hospital-Service-Desk#workflow)
+- [Comentario](Diccionario-de-Datos-‐-Hospital-Service-Desk#comentario)
+- [Adjunto](Diccionario-de-Datos-‐-Hospital-Service-Desk#adjunto)
+- [Auditoría](Diccionario-de-Datos-‐-Hospital-Service-Desk#auditoria)
+- [SLA](Diccionario-de-Datos-‐-Hospital-Service-Desk#sla)
 
 ## Endpoints
-- *(Próximamente)*
+- *(Agregar más adelante)*
