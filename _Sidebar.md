@@ -1,17 +1,17 @@
 # Documentación
 
 ## General
-- [Inicio](Home)
+- [[Home|Home]]
 
 ## Diccionario de Datos
-- [Área](Diccionario-de-Datos#-1-área-area)
-- [Ticket](Diccionario-de-Datos#-2-ticket)
-- [Usuario](Diccionario-de-Datos#-3-usuario-user)
-- [Workflow](Diccionario-de-Datos#-4-workflow)
-- [Comentario](Diccionario-de-Datos#-6-comentario-comment)
-- [Adjuntos](Diccionario-de-Datos#-7-adjunto-attachment)
-- [Auditoría](Diccionario-de-Datos#-8-auditoría-auditlog)
-- [SLA](Diccionario-de-Datos#-9-sla)
+- [[Diccionario de Datos#1-Área-area|Área]]
+- [[Diccionario de Datos#2-Ticket|Ticket]]
+- [[Diccionario de Datos#3-Usuario-user|Usuario]]
+- [[Diccionario de Datos#4-Workflow|Workflow]]
+- [[Diccionario de Datos#6-Comentario-comment|Comentario]]
+- [[Diccionario de Datos#7-Adjunto-attachment|Adjuntos]]
+- [[Diccionario de Datos#8-Auditoría-auditlog|Auditoría]]
+- [[Diccionario de Datos#9-SLA|SLA]]
 
 ## Endpoints
 - *(Agregar si luego creas documentación de API)*
