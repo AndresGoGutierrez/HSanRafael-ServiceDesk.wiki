@@ -9,4 +9,13 @@
 - [SLA](Diccionario-de-Datos-‐-Hospital-Service-Desk#sla)
 
 ## Endpoints
-- *(Agregar más adelante)*
+- [Áreas](Endpoints-‐-Hospital-Service-Desk#áreas)
+- [Tickets](Endpoints-‐-Hospital-Service-Desk#tickets)
+- [Adjuntos](Endpoints-‐-Hospital-Service-Desk#adjuntos)
+- [Auditoría](Endpoints-‐-Hospital-Service-Desk#auditoría)
+- [Autenticación](Endpoints-‐-Hospital-Service-Desk#autenticación)
+- [Comentarios](Endpoints-‐-Hospital-Service-Desk#comentarios)
+- [Métricas](Endpoints-‐-Hospital-Service-Desk#métricas)
+- [SLA](Endpoints-‐-Hospital-Service-Desk#sla)
+- [Usuarios](Endpoints-‐-Hospital-Service-Desk#usuarios)
+- [Workflow](Endpoints-‐-Hospital-Service-Desk#workflow)
