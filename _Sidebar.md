@@ -1,3 +1,6 @@
+## General
+- [Inicio](Home)
+
 ## Diccionario de Datos
 - [Área](Diccionario-de-Datos-‐-Hospital-Service-Desk#area)
 - [Ticket](Diccionario-de-Datos-‐-Hospital-Service-Desk#ticket)
